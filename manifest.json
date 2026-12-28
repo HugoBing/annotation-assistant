@@ -1,1 +1,9 @@
-
+{
+  "id": "annotation-assistant",
+  "name": "Annotation Assistant",
+  "version": "1.0.0",
+  "minAppVersion": "1.7.2",
+  "description": "Insert, remove, and navigate callouts with customizable types and autocomplete.",
+  "author": "TangBean",
+  "isDesktopOnly": false
+}
